@@ -20,8 +20,8 @@
     <meta name="description" content="Yapay zeka araçlarını kullanım alanı, erişim modeli ve ihtiyaçlarına göre keşfet. Araç seçme rehberleri, karşılaştırma ölçütleri ve pratik başlangıç ipuçları.">
     <meta name="keywords" content="toolboxai, yapay zeka araçları, ai dizini, en iyi yapay zeka, ücretsiz yapay zekalar, yapay zeka animasyon, ai video yapma, en iyi ai siteleri">
     
-    <link rel="icon" type="image/png" href="Logo.png">
-    <link rel="apple-touch-icon" href="Logo.png">
+    <link rel="icon" type="image/jpeg" href="Logo.jpg">
+    <link rel="apple-touch-icon" href="Logo.jpg">
 
     <title>ToolBoxAI - Yapay Zeka Araçları Dizini</title>
     <link rel="canonical" href="https://toolboxai.com.tr/">
@@ -78,15 +78,23 @@
         }
 
         .logo {
-            font-size: 24px;
-            font-weight: 700;
-            letter-spacing: -1px;
-            color: var(--text-main);
+            display: inline-flex;
+            align-items: center;
             text-decoration: none;
         }
 
-        .logo span {
-            color: var(--accent-color);
+        .logo img {
+            width: 52px;
+            height: 52px;
+            object-fit: contain;
+            border-radius: 12px;
+        }
+
+        @media (max-width: 640px) {
+            .logo img {
+                width: 44px;
+                height: 44px;
+            }
         }
 
         .lang-btn {
@@ -622,7 +630,7 @@ header { background: rgba(8, 13, 26, .82); }
             background: rgba(9, 13, 25, .82);
             border-bottom-color: rgba(148, 163, 184, .12);
         }
-        .logo { font-size: 22px; }
+        .logo img { width: 48px; height: 48px; }
         .nav-links { display: flex; align-items: center; gap: 24px; }
         .nav-links a {
             color: var(--text-muted);
@@ -749,7 +757,7 @@ header { background: rgba(8, 13, 26, .82); }
 
     <header>
         <div class="container nav-container">
-            <a href="#" class="logo">ToolBox<span>AI</span></a>
+            <a href="#" class="logo" aria-label="ToolBoxAI ana sayfa"><img src="Logo.jpg" alt="ToolBoxAI logo"></a>
             <nav class="nav-links" aria-label="Ana menü">
                 <a href="#toolsContainer" id="navExplore">Araçları keşfet</a>
                 <a href="#seoSection" id="navGuide">Rehber</a>
